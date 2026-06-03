@@ -45,7 +45,7 @@ The planned schedule for the June 2026 Data Lab Virtual Training Workshop "Advan
 | 5:00 PM   | *Adjourn for the day*                                            |
 | **Day 4** | **2026-06-11** |    Zoom: [Main Session](../software-setup/zoom-procedures.md#joining-a-zoom-call) |
 | 12:00 PM  | Pathway analysis with scRNA-seq |
-|           | [Pathway analysis slides (PDF)](#../slides/2026-06-11_pathway-analysis.pdf) |   |
+|           | [Pathway analysis slides (PDF)](../slides/2026-06-11_pathway-analysis.pdf) |   |
 | 12:30 PM   | Pathway analysis: Gene Set Enrichment Analysis (GSEA) | |
 |           | [GSEA instruction notebook](../completed-notebooks/scRNA-seq-advanced/04-gene_set_enrichment_analysis.nb.html) | |
 | 2:00 PM   | Pathway analysis: AUCell | |
