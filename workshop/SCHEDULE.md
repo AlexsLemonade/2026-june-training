@@ -15,7 +15,7 @@ The planned schedule for the June 2026 Data Lab Virtual Training Workshop "Advan
 | Time      | Topic        | Location |
 |-----------|--------------|----------|
 | **Day 1** | **2026-06-08** |        |
-| 12:00 PM  | [Welcome, Introductions and Getting Started (PDF)](#../slides/2026-06-08_workshop_intro.pdf) | Zoom: [Main Session](../software-setup/zoom-procedures.md#joining-a-zoom-call) |
+| 12:00 PM  | [Welcome, Introductions and Getting Started (PDF)](../slides/2026-06-08_workshop_intro.pdf) | Zoom: [Main Session](../software-setup/zoom-procedures.md#joining-a-zoom-call) |
 | 1:00 PM   | Introduction/Refresher to Single-cell Analysis with R and Bioconductor |
 |           | [Single-cell analysis with R slides (PDF)](#../slides/2026-06-08_scRNAseq_intro.pdf) | |
 |           | [Single-cell analysis with R instruction notebook](../completed-notebooks/scRNA-seq-advanced/01-read_filter_normalize_scRNA.nb.html) | |
