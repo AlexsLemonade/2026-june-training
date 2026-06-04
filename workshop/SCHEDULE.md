@@ -17,7 +17,7 @@ The planned schedule for the June 2026 Data Lab Virtual Training Workshop "Advan
 | **Day 1** | **2026-06-08** |        |
 | 12:00 PM  | [Welcome, Introductions and Getting Started (PDF)](../slides/2026-06-08_workshop_intro.pdf) | Zoom: [Main Session](../software-setup/zoom-procedures.md#joining-a-zoom-call) |
 | 1:00 PM   | Introduction/Refresher to Single-cell Analysis with R and Bioconductor |
-|           | [Single-cell analysis with R slides (PDF)](#../slides/2026-06-08_scRNAseq_intro.pdf) | |
+|           | [Single-cell analysis with R slides (PDF)](../slides/2026-06-08_scRNAseq_intro.pdf) | |
 |           | [Single-cell analysis with R instruction notebook](../completed-notebooks/scRNA-seq-advanced/01-read_filter_normalize_scRNA.nb.html) | |
 | 3:30 PM   | Questions and introduction to the exercises | Zoom: [Breakout Rooms](../software-setup/zoom-procedures.md#using-breakout-rooms) |
 | 4:00 PM   | Exercises and [consultation sessions](workshop-logistics.md#consultation-sessions) | [Slack channel](../software-setup/slack-procedures.md#general-use) |
@@ -36,7 +36,7 @@ The planned schedule for the June 2026 Data Lab Virtual Training Workshop "Advan
 | 5:00 PM   | *Adjourn for the day*                                            |
 | **Day 3** | **2026-06-10** |        |
 | 12:00 PM  | Differential expression analysis with scRNA-seq | Zoom: [Main Session](../software-setup/zoom-procedures.md#joining-a-zoom-call) |
-|           | [Differential expression slides (PDF)](#../slides/2026-06-10_differential-expression.pdf) |   |
+|           | [Differential expression slides (PDF)](../slides/2026-06-10_differential-expression.pdf) |   |
 |           | [Differential expression instruction notebook](../completed-notebooks/scRNA-seq-advanced/03-differential_expression.nb.html) |   |
 | 3:30 PM   | Questions and introduction to the exercises |  Zoom: [Breakout Rooms](../software-setup/zoom-procedures.md#using-breakout-rooms) |
 | 4:00 PM   | Exercises and [consultation sessions](workshop-logistics.md#consultation-sessions) | [Slack channel](../software-setup/slack-procedures.md#general-use) |
